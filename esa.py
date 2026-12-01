@@ -6,8 +6,10 @@ def price(product_name):
     amount = 200
   elif product_name == "smartphone":
     amount = 300
-  else:
-    amount = 400
+  elif product_name=="bluetooth":
+    amount=400
+  elif product_name=="speaker":
+    amount=500
   return amount
 total = price(product_name)
 quantity = 2
