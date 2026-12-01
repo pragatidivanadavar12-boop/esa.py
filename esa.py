@@ -10,6 +10,6 @@ def price(product_name):
     amount = 400
   return amount
 total = price(product_name)
-quantity = int(input("Enter quantity: "))
+quantity = 2
 final = quantity * total
 print(final)
